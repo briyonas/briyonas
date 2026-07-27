@@ -9,7 +9,9 @@
 |_______/ |__/      |__/ \____  $$ \______/ |__/  |__/ \_______/       \______/  \_______/|__/  |__/ \____  $$|__/  |__/    \_/    |__/
                          /$$  | $$                                                                   /$$  \ $$                         
                         |  $$$$$$/                                                                  |  $$$$$$/                         
-                         \______/                                                                    \______/                          
+                         \______/                                                                    \______/                  
+
+                         
   user@briyona-desk:~$ sysfetch --user briyona
   -------------------------------------------------------------
   OS .................. Linux / Web / Cloud
@@ -20,3 +22,11 @@
   Focus Area .......... Automata, Creative AI, Visual Media & Design
   Contact ............. your.email@example.com
   -------------------------------------------------------------
+
+Live System Diagnostics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=briyonas&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Briyona's GitHub Stats" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=briyonas&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
