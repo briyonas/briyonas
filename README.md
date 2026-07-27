@@ -13,13 +13,13 @@
                          
   user@briyona-desk:~$ sysfetch --user briyona
   -------------------------------------------------------------
-  OS .................. Linux / Web / Cloud
+  OS .................. Windows / Web / Cloud
   Uptime .............. 20 years
-  Kernel .............. B.Tech Computer Science (Sem 6)
+  Kernel .............. B.E Computer Science Engineering (Sem 7)
   Role ................ Google Student Ambassador & AI Developer
   Languages ........... Python, JavaScript, C++, SQL
-  Focus Area .......... Automata, Creative AI, Visual Media & Design
-  Contact ............. your.email@example.com
+  Focus Area .......... Artificial Intelligence, Creative AI, Visual Media & Design
+  Contact ............. briyonasanghvi@gmail.com
   -------------------------------------------------------------
 ```
 ⚡ Live System Diagnostics
