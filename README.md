@@ -22,7 +22,7 @@
   Focus Area .......... Automata, Creative AI, Visual Media & Design
   Contact ............. your.email@example.com
   -------------------------------------------------------------
-
+```
 ⚡ Live System Diagnostics
 
 [![Briyona's GitHub Stats](https://github-readme-stats.vercel.app/api?username=briyonas&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
