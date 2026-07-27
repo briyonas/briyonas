@@ -23,10 +23,8 @@
   Contact ............. your.email@example.com
   -------------------------------------------------------------
 
-Live System Diagnostics
+⚡ Live System Diagnostics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=briyonas&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Briyona's GitHub Stats" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=briyonas&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+[![Briyona's GitHub Stats](https://github-readme-stats.vercel.app/api?username=briyonas&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=briyonas&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
